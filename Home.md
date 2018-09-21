@@ -1,3 +1,3 @@
 Welcome to the sports-analytics wiki!
-![](https://imgur.com/a/tnkCaHu)
+![Screenshot1](C:\Users\Oliver\Desktop\Studium\BachelorProjekt)
 
