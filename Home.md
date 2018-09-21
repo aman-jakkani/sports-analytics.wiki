@@ -1,3 +1,3 @@
 Welcome to the sports-analytics wiki!
-![Screenshot1](C:\Users\Oliver\Desktop\Studium\BachelorProjekt)
+[Documents](https://github.com/parsadastjerdi/sports-analytics/wiki/Documents)
 
