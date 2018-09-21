@@ -12,5 +12,3 @@
 
 ## Prospectus
 [Prospectus](https://drive.google.com/open?id=18EluRzHQXPWtgrJn6hNIXez8hv9rPWNL)
-
-[Home](https://github.com/parsadastjerdi/sports-analytics/wiki/Home)
