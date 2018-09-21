@@ -3,6 +3,8 @@
 
 [Darwin Schlenk](https://drive.google.com/open?id=1-t4gVDzHDoE8ezOI_KN0926R8wEf2NdQ)
 
+[Artur Ritter](https://drive.google.com/open?id=1VMbvR5ABLWYpflolZzp_CTHf97Jwk7nx)
+
 ## Journals
 [Oliver Nimz](https://drive.google.com/open?id=1jzFfiPsXdsM1ZX2lYDuXC-_CwlBXxKGb)
 
