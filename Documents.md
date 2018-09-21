@@ -6,7 +6,7 @@
 [Artur Ritter](https://drive.google.com/open?id=1VMbvR5ABLWYpflolZzp_CTHf97Jwk7nx)
 
 ## Journals
-[Oliver Nimz](https://drive.google.com/open?id=1jzFfiPsXdsM1ZX2lYDuXC-_CwlBXxKGb)
+[Oliver Nimz](https://drive.google.com/open?id=1QBhIC7S88yoblgtHl_Ic4sXURS6ofMY1f8GQ8gqoXUE)
 
 [Artur Ritter](https://drive.google.com/open?id=1O-XtPAD1Jpg1UQRe7NRIS5aQx81VmKZIbKh09ahzuM8)
 
