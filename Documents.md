@@ -20,8 +20,7 @@
 
 ## Sprints
 
-### Sprint 1
-[Sprint Report]()
+### Sprint 1 [Sprint Report]()
 ### Sprint 2
 [Sprint Report]()
 ### Sprint 3
