@@ -31,5 +31,4 @@
 ### Sprint 5
 [Sprint 5 Report](https://drive.google.com/open?id=1QJh5HtgwOqQn8etyA3VG1kucd9ZGWove)
 ### Sprint 6
-[Sprint 6 Report] Sprint 6
 [Sprint 6 Report](https://drive.google.com/open?id=1QJh5HtgwOqQn8etyA3VG1kucd9ZGWove))
