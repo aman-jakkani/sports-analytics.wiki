@@ -21,16 +21,18 @@
 ## Sprints
 
 ### Sprint 1
-[Sprint Report](https://drive.google.com/open?id=1OFk_1b5A9jYBc93hSPEgAJF271Cx-4wP)
+[Sprint report](https://drive.google.com/open?id=1OFk_1b5A9jYBc93hSPEgAJF271Cx-4wP)
 ### Sprint 2
-[Sprint Report](https://drive.google.com/open?id=1p8rmt0Cv3IRhmlbqmOdOG15tsEU__0Yx)
-### Final Sprint Report
-[Final Sprint Report](https://docs.google.com/document/d/1nRIWyucG9LOpGeW9k9dvsBIqoEBHU_-aBMoeRH6UbT8/edit?usp=sharing)
+[Sprint report](https://drive.google.com/open?id=1p8rmt0Cv3IRhmlbqmOdOG15tsEU__0Yx)
+### Final sprint report for 1st semester
+[Final sprint report for 1st semester](https://docs.google.com/document/d/1nRIWyucG9LOpGeW9k9dvsBIqoEBHU_-aBMoeRH6UbT8/edit?usp=sharing)
 ### Sprint 4
-[Sprint 4 Report](https://drive.google.com/open?id=1IvIZ95JQk9iLxgmjYsU771OOEtAWYa9f)
+[Sprint 4 report](https://drive.google.com/open?id=1IvIZ95JQk9iLxgmjYsU771OOEtAWYa9f)
 ### Sprint 5
-[Sprint 5 Report](https://drive.google.com/open?id=1QJh5HtgwOqQn8etyA3VG1kucd9ZGWove)
+[Sprint 5 report](https://drive.google.com/open?id=1QJh5HtgwOqQn8etyA3VG1kucd9ZGWove)
 ### Sprint 6
-[Sprint 6 Report](https://drive.google.com/open?id=1WKPZzGWEzdbb2WSXDIm3hvlxOctmzWMs)
+[Sprint 6 report](https://drive.google.com/open?id=1WKPZzGWEzdbb2WSXDIm3hvlxOctmzWMs)
 ### Sprint 7
-[Sprint 7 Report](https://drive.google.com/open?id=1SsbRmeW_xfPi1JIjB78hJJNYm5be9_xB)
+[Sprint 7 report](https://drive.google.com/open?id=1SsbRmeW_xfPi1JIjB78hJJNYm5be9_xB)
+### Final sprint report for 2nd semester
+[Final sprint report for 2nd semester]()
